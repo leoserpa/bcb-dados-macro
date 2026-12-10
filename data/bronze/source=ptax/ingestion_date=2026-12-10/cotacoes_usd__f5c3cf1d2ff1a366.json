@@ -1,0 +1,293 @@
+{
+  "ingestion_date": "2026-12-10",
+  "payload_sha256": "f5c3cf1d2ff1a366e7e523eea74842ba94091f19c01a9ade752fb583d6035e72",
+  "record_count": 35,
+  "records": [
+    {
+      "cotacaoCompra": 5.5642,
+      "cotacaoVenda": 5.5648,
+      "dataHoraCotacao": "2026-12-01 10:08:12.469318",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.58,
+      "cotacaoVenda": 5.5806,
+      "dataHoraCotacao": "2026-12-01 11:03:12.368326",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.5678,
+      "cotacaoVenda": 5.5684,
+      "dataHoraCotacao": "2026-12-01 12:07:14.360484",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.56,
+      "cotacaoVenda": 5.5606,
+      "dataHoraCotacao": "2026-12-01 13:08:23.133749",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.568,
+      "cotacaoVenda": 5.5686,
+      "dataHoraCotacao": "2026-12-01 13:08:23.32688",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.5882,
+      "cotacaoVenda": 5.5888,
+      "dataHoraCotacao": "2026-12-02 10:10:11.101112",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.5981,
+      "cotacaoVenda": 5.5987,
+      "dataHoraCotacao": "2026-12-02 11:09:10.412389",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.5876,
+      "cotacaoVenda": 5.5882,
+      "dataHoraCotacao": "2026-12-02 12:07:14.582644",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.5884,
+      "cotacaoVenda": 5.589,
+      "dataHoraCotacao": "2026-12-02 13:03:17.674635",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.5906,
+      "cotacaoVenda": 5.5912,
+      "dataHoraCotacao": "2026-12-02 13:03:17.77758",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.6199,
+      "cotacaoVenda": 5.6205,
+      "dataHoraCotacao": "2026-12-03 10:06:14.050405",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.6039,
+      "cotacaoVenda": 5.6045,
+      "dataHoraCotacao": "2026-12-03 11:04:10.206462",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.5969,
+      "cotacaoVenda": 5.5975,
+      "dataHoraCotacao": "2026-12-03 12:04:11.201063",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.603,
+      "cotacaoVenda": 5.6036,
+      "dataHoraCotacao": "2026-12-03 13:07:19.493568",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6059,
+      "cotacaoVenda": 5.6065,
+      "dataHoraCotacao": "2026-12-03 13:07:19.57246",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.7001,
+      "cotacaoVenda": 5.7007,
+      "dataHoraCotacao": "2026-12-04 10:11:11.068003",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.6919,
+      "cotacaoVenda": 5.6925,
+      "dataHoraCotacao": "2026-12-04 11:12:48.146403",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6973,
+      "cotacaoVenda": 5.6979,
+      "dataHoraCotacao": "2026-12-04 12:03:10.377364",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6818,
+      "cotacaoVenda": 5.6824,
+      "dataHoraCotacao": "2026-12-04 13:09:23.70762",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6928,
+      "cotacaoVenda": 5.6934,
+      "dataHoraCotacao": "2026-12-04 13:09:23.81406",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.6871,
+      "cotacaoVenda": 5.6877,
+      "dataHoraCotacao": "2026-12-07 10:12:29.011308",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.7033,
+      "cotacaoVenda": 5.7039,
+      "dataHoraCotacao": "2026-12-07 11:06:05.298955",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6449,
+      "cotacaoVenda": 5.6455,
+      "dataHoraCotacao": "2026-12-07 12:07:45.155996",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6447,
+      "cotacaoVenda": 5.6454,
+      "dataHoraCotacao": "2026-12-07 13:08:17.655162",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.67,
+      "cotacaoVenda": 5.6706,
+      "dataHoraCotacao": "2026-12-07 13:08:17.76025",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.7639,
+      "cotacaoVenda": 5.7645,
+      "dataHoraCotacao": "2026-12-08 10:06:12.274423",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.7827,
+      "cotacaoVenda": 5.7833,
+      "dataHoraCotacao": "2026-12-08 11:07:17.753642",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.7676,
+      "cotacaoVenda": 5.7682,
+      "dataHoraCotacao": "2026-12-08 12:10:17.044923",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.7736,
+      "cotacaoVenda": 5.7742,
+      "dataHoraCotacao": "2026-12-08 13:05:25.155256",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.772,
+      "cotacaoVenda": 5.7726,
+      "dataHoraCotacao": "2026-12-08 13:05:25.166955",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    },
+    {
+      "cotacaoCompra": 5.6953,
+      "cotacaoVenda": 5.6959,
+      "dataHoraCotacao": "2026-12-09 10:05:16.564855",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Abertura"
+    },
+    {
+      "cotacaoCompra": 5.6925,
+      "cotacaoVenda": 5.6931,
+      "dataHoraCotacao": "2026-12-09 11:06:12.264856",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6759,
+      "cotacaoVenda": 5.6765,
+      "dataHoraCotacao": "2026-12-09 12:04:14.442814",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6752,
+      "cotacaoVenda": 5.6758,
+      "dataHoraCotacao": "2026-12-09 13:04:37.842748",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Intermediário"
+    },
+    {
+      "cotacaoCompra": 5.6847,
+      "cotacaoVenda": 5.6853,
+      "dataHoraCotacao": "2026-12-09 13:04:38.045005",
+      "paridadeCompra": 1.0,
+      "paridadeVenda": 1.0,
+      "tipoBoletim": "Fechamento"
+    }
+  ],
+  "request": {
+    "data_final": "2026-12-10",
+    "data_inicial": "2026-12-01",
+    "moeda": "USD"
+  },
+  "source": "ptax"
+}

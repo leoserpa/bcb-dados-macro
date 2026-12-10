@@ -1,0 +1,21 @@
+{
+  "ingestion_date": "2026-12-10",
+  "payload_sha256": "f2bfbd713dffd9cda96232452a91c84c9c720ee2c06f9d427f99e75961898692",
+  "record_count": 2,
+  "records": [
+    {
+      "data": "01/09/2026",
+      "valor": "70.00"
+    },
+    {
+      "data": "01/10/2026",
+      "valor": "69.70"
+    }
+  ],
+  "request": {
+    "codigo_serie": 4513,
+    "data_final": "2026-12-10",
+    "data_inicial": "2026-09-24"
+  },
+  "source": "sgs"
+}
