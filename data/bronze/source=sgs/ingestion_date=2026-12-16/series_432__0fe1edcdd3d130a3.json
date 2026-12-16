@@ -1,0 +1,49 @@
+{
+  "ingestion_date": "2026-12-16",
+  "payload_sha256": "0fe1edcdd3d130a3fcac466ff7d09b366b989b7ffa4a6450d9af275bbc04672c",
+  "record_count": 9,
+  "records": [
+    {
+      "data": "08/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "09/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "10/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "11/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "12/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "13/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "14/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "15/12/2026",
+      "valor": "13.75"
+    },
+    {
+      "data": "16/12/2026",
+      "valor": "13.75"
+    }
+  ],
+  "request": {
+    "codigo_serie": 432,
+    "data_final": "2026-12-16",
+    "data_inicial": "2026-12-08"
+  },
+  "source": "sgs"
+}
