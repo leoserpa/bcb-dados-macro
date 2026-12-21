@@ -1,0 +1,21 @@
+{
+  "ingestion_date": "2026-12-21",
+  "payload_sha256": "55c1dc0252a5c041ca3134eada7a75ac5b75f125c0c073a5430b19901a904a09",
+  "record_count": 2,
+  "records": [
+    {
+      "data": "01/09/2026",
+      "valor": "5.2"
+    },
+    {
+      "data": "01/10/2026",
+      "valor": "5.1"
+    }
+  ],
+  "request": {
+    "codigo_serie": 24369,
+    "data_final": "2026-12-21",
+    "data_inicial": "2026-09-24"
+  },
+  "source": "sgs"
+}
