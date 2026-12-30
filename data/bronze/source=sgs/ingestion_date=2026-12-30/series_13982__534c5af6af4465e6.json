@@ -1,0 +1,37 @@
+{
+  "ingestion_date": "2026-12-30",
+  "payload_sha256": "534c5af6af4465e6af00c0db75107c6a9cba63573b261527a41379e4b8f80e25",
+  "record_count": 6,
+  "records": [
+    {
+      "data": "21/12/2026",
+      "valor": "365311"
+    },
+    {
+      "data": "22/12/2026",
+      "valor": "365228"
+    },
+    {
+      "data": "23/12/2026",
+      "valor": "364824"
+    },
+    {
+      "data": "24/12/2026",
+      "valor": "365502"
+    },
+    {
+      "data": "28/12/2026",
+      "valor": "365328"
+    },
+    {
+      "data": "29/12/2026",
+      "valor": "364982"
+    }
+  ],
+  "request": {
+    "codigo_serie": 13982,
+    "data_final": "2026-12-30",
+    "data_inicial": "2026-12-21"
+  },
+  "source": "sgs"
+}
